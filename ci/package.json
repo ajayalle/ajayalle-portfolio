@@ -1,0 +1,9 @@
+{
+  "name": "ajayalle-portfolio-ci",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Development-only lint tooling; no website runtime npm dependencies.",
+  "devDependencies": {
+    "eslint": "^10.0.0"
+  }
+}
