@@ -1,0 +1,30 @@
+name: Quality CI
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, ci/phase-3-quality]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Install development-only lint tools
+        run: npm --prefix ci install --ignore-scripts --no-fund --no-audit
+      - name: Lint JavaScript correctness rules
+        run: ci/node_modules/.bin/eslint portfolio.js analytics.js contact.js tests/*.test.cjs
+      - name: Validate static site references
+        run: node ci/check-site.cjs
+      - name: Run regression tests
+        run: node --test tests/*.test.cjs
+      - name: Audit CI tool dependencies
+        run: npm --prefix ci audit --audit-level=moderate

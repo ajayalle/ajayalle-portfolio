@@ -1,5 +1,7 @@
 # Ajay Alle — Personal Portfolio
 
+[![Quality CI](https://github.com/ajayalle/ajayalle-portfolio/actions/workflows/regression.yml/badge.svg?branch=main)](https://github.com/ajayalle/ajayalle-portfolio/actions/workflows/regression.yml)
+
 > Building practical software, intelligent applications and real-world systems.
 
 [View the live portfolio](https://ajayalle.vercel.app) · [LinkedIn](https://linkedin.com/in/alle-ajay)
@@ -95,3 +97,9 @@ Keep relative asset paths intact when moving or renaming files. Review PDF docum
 ---
 
 **Learn. Build. Improve.**
+
+## Continuous integration
+
+CI runs ESLint correctness rules, static local asset and JavaScript syntax checks, Node regression tests and npm audit of development-only lint tooling. The website has no npm runtime dependencies; external CDN scripts, fonts, hosted APIs and Vercel services are outside this audit. The lint package is isolated under `ci/` to preserve static hosting behavior. npm resolves the tool dependency tree on each run; a committed lockfile is still needed for fully reproducible tooling.
+
+The badge reports the workflow status for `main`, so it may not show a run until this change is merged.
