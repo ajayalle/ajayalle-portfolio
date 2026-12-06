@@ -3,7 +3,7 @@ const {test}=require('node:test');
 const assert=require('node:assert/strict');
 const {readFileSync}=require('node:fs');
 const vm=require('node:vm');
-const html=readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
+const html=readFileSync(require('node:path').join(__dirname,'../portfolio.js'),'utf8');
 
 function setup(fetchImpl, project=null){
   const messages={children:[],scrollTop:0,scrollHeight:0,appendChild(node){this.children.push(node);}};
