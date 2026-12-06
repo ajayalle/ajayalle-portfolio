@@ -6,6 +6,8 @@
 
 [View the live portfolio](https://ajayalle.vercel.app) · [LinkedIn](https://linkedin.com/in/alle-ajay)
 
+[Portfolio walkthrough](docs/DEMO.md) · [Privacy and rights review](docs/PRIVACY.md) · [GitHub projects](https://github.com/ajayalle?tab=repositories)
+
 ## Overview
 
 My personal portfolio presents my engineering journey, technical interests, academic projects, experience, education, certifications and professional contact information. It reflects my focus on AI/ML, computer vision, Python, software development, IoT and embedded systems.
@@ -18,6 +20,16 @@ My personal portfolio presents my engineering journey, technical interests, acad
 - Resume and downloadable certification documents
 - Interactive developer mode and AI assistant interface
 - Contact form with submission status feedback
+
+## Published project repositories
+
+| Project | Repository |
+| --- | --- |
+| Student Performance Analytics | [Python analytics](https://github.com/ajayalle/student_performance_analytics) |
+| Battery Test Bench Simulator | [Streamlit simulator](https://github.com/ajayalle/EDUNET) |
+| MAP Bookstore | [Frontend demo](https://github.com/ajayalle/ai-workshop) |
+
+The portfolio's Wi-Fi attendance, gesture automation, Verilog adder and smaller Python builds have case studies, but corresponding source repositories were not present in the current public repository inventory. The site therefore labels its GitHub profile and repository-directory links accurately rather than implying that they lead to individual project source code.
 
 ## Technology stack
 
@@ -102,4 +114,8 @@ Keep relative asset paths intact when moving or renaming files. Review PDF docum
 
 CI runs ESLint correctness rules, static local asset and JavaScript syntax checks, Node regression tests and npm audit of development-only lint tooling. The website has no npm runtime dependencies; external CDN scripts, fonts, hosted APIs and Vercel services are outside this audit. The lint package is isolated under `ci/` to preserve static hosting behavior. npm resolves the tool dependency tree on each run; a committed lockfile is still needed for fully reproducible tooling.
 
-The badge reports the workflow status for `main`, so it may not show a run until this change is merged.
+The badge reports the actual workflow status for `main`.
+
+## Licensing and privacy
+
+No explicit open-source license is included. The website source, personal images, resume and third-party-issued certificates require separate rights and privacy review. See [the privacy and rights review](docs/PRIVACY.md). No new public-use rights are granted by this documentation.
