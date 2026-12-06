@@ -1,0 +1,47 @@
+
+  /* A distinct contact concept: editorial layout with crimson signal accents */
+  .contact-reference{padding:135px 6vw 125px;background:radial-gradient(ellipse at 88% 22%,rgba(143,16,24,.18),transparent 32%),#070707;position:relative;isolation:isolate;overflow:hidden}
+  .contact-reference:before{content:"AA";position:absolute;right:-.04em;top:4%;font-family:'Anton',sans-serif;font-size:clamp(230px,38vw,570px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(243,241,237,.055);pointer-events:none;z-index:-1}
+  .contact-reference:after{content:"";position:absolute;left:6vw;right:6vw;top:0;height:1px;background:linear-gradient(90deg,var(--crimson-bright),rgba(243,241,237,.12) 48%,transparent)}
+  .contact-reference-grid{max-width:1500px;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);gap:clamp(50px,8vw,130px);align-items:start}
+  .contact-reference-left .contact-top{margin:0 0 44px}
+  .contact-reference-left .contact-top:before{content:"07 / GET IN TOUCH";display:block;font-size:10px;letter-spacing:.24em;color:var(--crimson-bright);margin-bottom:25px;font-weight:600}
+  .contact-reference-left .contact-top h2{font-family:'Anton',sans-serif;font-size:clamp(58px,8vw,112px);line-height:.9;letter-spacing:-.015em;text-transform:uppercase;max-width:650px}
+  .contact-reference-left .contact-top h2:after{content:"Let's make it useful.";display:block;font-family:'Inter',sans-serif;font-size:clamp(14px,1.4vw,17px);font-weight:400;letter-spacing:.01em;line-height:1.6;color:var(--gray);margin-top:24px;text-transform:none}
+  .contact-reference form.contact-form{gap:25px;padding:32px;border:1px solid rgba(243,241,237,.13);background:rgba(12,12,12,.72);position:relative}
+  .contact-reference form.contact-form:before{content:"PROJECT INQUIRY";position:absolute;top:-8px;left:22px;background:#0b0b0b;padding:0 10px;color:#888;font-size:9px;letter-spacing:.2em}
+  .contact-reference .field{padding:0 0 4px}
+  .contact-reference .field label{font-size:10px;letter-spacing:.18em;color:#a1a1a1;margin-bottom:11px}
+  .contact-reference .field input,.contact-reference .field textarea{font-size:17px;padding:9px 0 15px;border-bottom:1px solid rgba(243,241,237,.2);color:#f3f1ed}
+  .contact-reference .field input:focus,.contact-reference .field textarea:focus{border-color:var(--crimson-bright)}
+  .contact-reference .field input::placeholder,.contact-reference .field textarea::placeholder{color:#626262}
+  .contact-reference .field textarea{min-height:76px}
+  .contact-reference form.contact-form button{margin-top:8px;min-height:65px;padding:20px 24px;border-radius:0;background:var(--crimson-bright);color:#fff;font-size:11px;letter-spacing:.16em;justify-content:space-between;width:100%;transition:background .3s,transform .3s}
+  .contact-reference form.contact-form button:hover{background:#d12c36;transform:translateY(-3px)}
+  .contact-reference form.contact-form button span{font-size:24px}
+  .contact-reference-right{padding:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-width:0}
+  .contact-person{gap:22px;margin:0 0 54px;padding-bottom:28px;border-bottom:1px solid rgba(243,241,237,.15)}
+  .contact-person-photo{width:92px;height:104px;flex:0 0 92px;border-radius:0;border-color:rgba(243,241,237,.22);background:#111}
+  .contact-person-photo span{width:12px;height:12px;border:2px solid #070707;right:7px;bottom:7px}
+  .contact-person-details h3{font-family:'Anton',sans-serif;font-size:30px;font-weight:400;letter-spacing:.015em;text-transform:uppercase;margin-bottom:7px}
+  .contact-person-details p{font-size:10px;letter-spacing:.2em;color:#999}
+  .contact-direct-label{font-size:10px;letter-spacing:.22em;color:var(--crimson-bright);margin-bottom:20px}
+  .contact-direct-email {
+    font-size: clamp(14px, 1.8vw, 28px);
+    font-weight: 500;
+    letter-spacing: -0.045em;
+    line-height: 1.18;
+    padding-bottom: 17px;
+    border-bottom: 1px solid rgba(243, 241, 237, 0.2);
+    white-space: nowrap;
+}
+  .contact-direct-email:hover{color:#fff}
+  .contact-direct-email:after{content:"↗";display:inline-block;color:var(--crimson-bright);font-size:.6em;margin-left:12px;vertical-align:top;transition:transform .25s}
+  .contact-direct-email:hover:after{transform:translate(4px,-4px)}
+  .contact-socials{gap:10px;margin-top:34px}
+  .contact-socials a{width:48px;height:48px;border-radius:0;border-color:rgba(243,241,237,.22)}
+  .contact-socials a:hover{border-color:var(--crimson-bright);background:rgba(184,35,44,.13);transform:translateY(-3px)}
+  .contact-socials svg{width:20px;height:20px}
+  .contact-reference-right:after{content:"AVAILABLE FOR COLLABORATIONS · PYTHON · AI/ML · SOFTWARE";font-size:9px;line-height:1.8;letter-spacing:.16em;color:#777;margin-top:58px;max-width:360px}
+  @media(max-width:860px){.contact-reference{padding:95px 7vw 85px}.contact-reference-grid{grid-template-columns:1fr;gap:70px}.contact-reference:before{top:20%;right:-.1em}.contact-reference-right:after{margin-top:38px}}
+  @media(max-width:520px){.contact-reference form.contact-form{padding:26px 20px;gap:23px}.contact-reference-left .contact-top h2{font-size:clamp(53px,15vw,76px)}.contact-person-photo{width:78px;height:90px;flex-basis:78px}.contact-person-details h3{font-size:24px}.contact-direct-email{font-size:clamp(22px,7vw,32px)}.contact-reference form.contact-form button{padding:19px 20px;min-height:60px}}

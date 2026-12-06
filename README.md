@@ -22,8 +22,8 @@ My personal portfolio presents my engineering journey, technical interests, acad
 | Layer | Implementation |
 | --- | --- |
 | Structure | HTML5 |
-| Styling | CSS, embedded in `index.html` |
-| Interactivity | Vanilla JavaScript, embedded in `index.html` |
+| Styling | CSS in `portfolio.css` and contact-specific stylesheets |
+| Interactivity | Vanilla JavaScript in `portfolio.js`, `analytics.js` and `contact.js` |
 | Typography | Google Fonts |
 | Contact | FormSubmit AJAX integration |
 | AI assistant | Frontend integration with `/api/ai` |
@@ -48,12 +48,23 @@ The static page and bundled assets can be inspected locally. External fonts, con
 
 ```text
 ajayalle-portfolio/
-├── index.html           # Markup, styles and JavaScript
+├── index.html           # Markup and script/style references
+├── portfolio.css        # Main stylesheet
+├── contact-reference.css
+├── contact-concept.css  # Contact styling overrides (original cascade order)
+├── portfolio.js         # Navigation, project dialogs, AI and developer mode
+├── analytics.js         # Optional interaction tracking
+├── contact.js           # Contact form integration
+├── tests/               # Node regression tests
 ├── aa-logo.png          # Brand asset
 ├── ajay-portrait-*.png  # Portrait assets
 ├── *.pdf                # Resume and certification documents
 └── README.md
 ```
+
+## Tests
+
+Run `node --test tests/ai-assistant.test.cjs` with Node.js 20 or newer.
 
 ## Application overview
 
