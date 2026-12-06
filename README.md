@@ -25,9 +25,9 @@ My personal portfolio presents my engineering journey, technical interests, acad
 
 | Project | Repository |
 | --- | --- |
-| Student Performance Analytics | [Python analytics](https://github.com/ajayalle/student_performance_analytics) |
-| Battery Test Bench Simulator | [Streamlit simulator](https://github.com/ajayalle/EDUNET) |
-| MAP Bookstore | [Frontend demo](https://github.com/ajayalle/ai-workshop) |
+| Student Performance Analytics | [Python analytics](https://github.com/ajayalle/student-performance-analytics) |
+| Battery Test Bench Simulator | [Streamlit simulator](https://github.com/ajayalle/battery-test-bench-simulator) |
+| MAP Bookstore | [Frontend demo](https://github.com/ajayalle/map-bookstore-frontend) |
 
 The portfolio's Wi-Fi attendance, gesture automation, Verilog adder and smaller Python builds have case studies, but corresponding source repositories were not present in the current public repository inventory. The site therefore labels its GitHub profile and repository-directory links accurately rather than implying that they lead to individual project source code.
 
